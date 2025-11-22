@@ -35,7 +35,7 @@ class LLMQACli:
             api_key: API key for the LLM service (defaults to env variable)
             model: Model name to use (default: gemini-pro)
         """
-        self.api_key = api_key or os.getenv("AIzaSyBpYVBjZscwznagNa_7CKU2aCgBKcjO5Sg")
+        self.api_key = api_key or os.getenv("GEMINI_API_KEY")
         if not self.api_key:
             raise ValueError(
                 "API key not provided. Set GEMINI_API_KEY environment variable "
